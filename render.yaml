@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: froxprox
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EMBED
+        value: "1"
